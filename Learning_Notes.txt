@@ -1,0 +1,31 @@
+MODULE 05 - PYTHON APPLICATION DEVELOPMENT
+1. Introduction
+Python is a programming language used to develop applications and APIs.
+2. FastAPI
+FastAPI is a Python framework used to build REST APIs.
+3. SQLite Database
+SQLite is used to store student information such as ID, name and age.
+4. CRUD Operations
+Create - Add new student details.
+Read - Display student details.
+Update - Modify student details.
+Delete - Remove student details.
+5. Pydantic Validation
+Pydantic validates input data.
+Name must contain at least 2 characters.
+Age must be between 1 and 100.
+6. API Authentication
+HTTP Basic Authentication is used to protect API access.
+Username: admin
+Password: python123
+7. Testing Results
+POST - Successful
+GET - Successful
+PUT - Successful
+DELETE - Tested
+Validation - 422 error for invalid input
+Authentication - 401 Unauthorized for wrong password
+8. Conclusion
+I developed a Student Management REST API using Python,
+FastAPI and SQLite. I learned CRUD operations,
+data validation and API authentication.
